@@ -130,5 +130,4 @@ The final dashboard provides a structured view of Blinkit's sales and outlet per
 
 **Omkar Ashok Jelugadekar**
 
-B.Tech – Electronics and Communication Engineering
 Data Analysis | Power BI | SQL | Python
